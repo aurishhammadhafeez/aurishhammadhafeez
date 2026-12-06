@@ -15,6 +15,7 @@ I help founders, nonprofits, and operations-heavy teams plan, build, stabilize, 
 
 ## Public Work
 
+- [commerce-ops-agent](https://github.com/aurishhammadhafeez/commerce-ops-agent): LangGraph agent with an MCP server that investigates order, inventory and 3PL problems and proposes fixes, with human approval before every write. Tests and an eval suite; runs on a free local model.
 - [spotter-assessment](https://github.com/aurishhammadhafeez/spotter-assessment): Django + React HOS trip planner with route planning, stops, ELD-style log sheets, tests, and deployment notes.
 
 Most of my current work is in private product and client repositories. I share sanitized case studies, architecture notes, and walkthroughs where appropriate.
